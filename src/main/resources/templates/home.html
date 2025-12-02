@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+</head>
+<body>
+  <h1>Seja Bem Vindo</h1>
+
+    <div id="conteudo">
+        <button id="btnCarregar" th:data-url="@{/adc}" th:attr="onclick=|mostrar()|">Clique</button>
+    </div>
+
+  <!-- jQuery .js -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script th:src="@{/js/script.js}"></script>
+</body>
+</html>
